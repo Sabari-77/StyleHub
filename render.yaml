@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: stylehub-storefront
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: SECRET_KEY
+        generateValue: true
+      - key: FLASK_ENV
+        value: production
